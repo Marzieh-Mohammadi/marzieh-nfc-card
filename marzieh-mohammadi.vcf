@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Mohammadi;Marzieh;;;
+FN:Marzieh Mohammadi
+TITLE:AI & Robotics Researcher
+TEL;TYPE=CELL,VOICE:+989136489543
+EMAIL;TYPE=INTERNET:mrziehmohamadi@gmail.com
+URL:https://www.linkedin.com/in/marzieh-mohammadi1998/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/marzieh-mohammadi1998/
+X-SOCIALPROFILE;TYPE=google-scholar:https://scholar.google.com/citations?user=FWRlAxwAAAAJ&hl=en
+NOTE:Research interests: Machine Learning, Deep Learning, 3D Computer Vision, Point Cloud Analysis.
+END:VCARD
